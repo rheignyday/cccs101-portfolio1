@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <!--
+        CCCS 101: Introduction to Computing
+        Lesson      : Web E-Portfolio Development, Quality Assurance, and Project Defense
+        Section     : 2. Information Architecture: Planning the Six-Page Site
+                      3. Curating Artifacts: Selection, Preparation, and the Artifact Card
+                      4. Writing Reflective Narratives
+                      5. Domain Exploration Pages: Applied Fields, Emerging Technology, and Local Needs
+                      7. Accessibility Audit: Testing Against WCAG 2.2
+        File        : components_demo.html
+        Description : One page that combines every HTML example from the e-portfolio
+                      lesson: skip link, six-link navigation, artifact cards with a
+                      figure and pseudocode, a reflection, a domain card, an
+                      accessible table, and a sources list.
+        Note        : Press Tab once after the page loads to see the skip link. The
+                      six navigation links point to the pages of your own
+                      e-portfolio, so they show Not Found here.
+        How to open : double-click the file, or right-click it in VS Code and
+                      choose Open with Live Server.
+    -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>E-Portfolio Components | CCCS 101 Example</title>
+   <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<!-- ===== Lesson code starts here ===== -->
+<a class="skip-link" href="#main-content">Skip to main content</a>
+<!-- ===== Lesson code ends here ===== -->
+
+<header class="site-header">
+    <div class="logo">
+        <a href="index.html">Teyvat Adventurer's Journal</a>
+    </div>
+<!-- ===== Lesson code starts here ===== -->
+
+<nav>
+    <ul class="nav-links">
+        <li><a href="index.html" class="active" aria-current="page">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="domains.html">Domains</a></li>
+        <li><a href="reflections.html">Reflections</a></li>
+        <li><a href="contact.html">Contact</a></li>
+    </ul>
+</nav>
+<!-- ===== Lesson code ends here ===== -->
+</header>
+
+<!-- ===== Lesson code starts here ===== -->
+
+<main id="main-content">
+
+    <!-- HERO SECTION -->
+    <section class="hero-section">
+
+        <p class="subtitle">✦ WELCOME, TRAVELER! ✦</p>
+
+        <h1>My Adventurer's Journal</h1>
+
+        <h2>Welcome to My World of Teyvat</h2>
+
+        <p>
+            Hello! My name is Caithlene Rheign M. Tanay, a Computer Science
+            student exploring the world of technology,
+            programming, and digital creativity.
+        </p>
+
+        <p>
+             Just like the Traveler exploring the seven nations
+             of Teyvat, I am on my own journey of learning,
+             overcoming challenges, and improving my skills
+            in the world of Computer Science.
+        </p>
+
+        <a href="projects.html" class="btn">
+            Explore My Artifacts
+        </a>
+
+    </section>
+
+
+    <!-- FEATURED PAGES -->
+    <section class="container">
+
+        <h2 class="section-title">
+            ✦ Explore My Journey ✦
+        </h2>
+
+        <div class="cards-grid">
+
+            <!-- ABOUT CARD -->
+            <article class="card">
+                <h3>✧ Traveler Profile</h3>
+
+                <p>
+                    Get to know me, my background,
+                    interests, and skills as a
+                    Computer Science student.
+                </p>
+
+                <a href="about.html">View Profile →</a>
+            </article>
+
+
+            <!-- PROJECTS CARD -->
+            <article class="card">
+                <h3>✧ Artifact Collection</h3>
+
+                <p>
+                    Explore my projects, laboratory
+                    activities, programming exercises,
+                    and academic achievements.
+                </p>
+
+                <a href="projects.html">View Artifacts →</a>
+            </article>
+
+
+            <!-- DOMAINS CARD -->
+            <article class="card">
+                <h3>✧ Elements of Computing</h3>
+
+                <p>
+                    Discover different computing fields,
+                    emerging technologies, and their
+                    applications in our community.
+                </p>
+
+                <a href="domains.html">Explore Domains →</a>
+            </article>
+
+        </div>
+
+    </section>
+
+</main>
+
+
+<footer class="site-footer">
+    <p>&copy; 2026 Student Name | Camarines Sur Polytechnic Colleges, Nabua, Camarines Sur.</p>
+    <p>Built with Semantic HTML5 and Vanilla CSS. Validated via W3C Standards.</p>
+</footer>
+</body>
+</html>

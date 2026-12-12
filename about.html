@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <!--
+        CCCS 101: Introduction to Computing
+        Lesson      : Web E-Portfolio Development, Quality Assurance, and Project Defense
+        Section     : 2. Information Architecture: Planning the Six-Page Site
+                      3. Curating Artifacts: Selection, Preparation, and the Artifact Card
+                      4. Writing Reflective Narratives
+                      5. Domain Exploration Pages: Applied Fields, Emerging Technology, and Local Needs
+                      7. Accessibility Audit: Testing Against WCAG 2.2
+        File        : components_demo.html
+        Description : One page that combines every HTML example from the e-portfolio
+                      lesson: skip link, six-link navigation, artifact cards with a
+                      figure and pseudocode, a reflection, a domain card, an
+                      accessible table, and a sources list.
+        Note        : Press Tab once after the page loads to see the skip link. The
+                      six navigation links point to the pages of your own
+                      e-portfolio, so they show Not Found here.
+        How to open : double-click the file, or right-click it in VS Code and
+                      choose Open with Live Server.
+    -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>E-Portfolio Components | CCCS 101 Example</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<!-- ===== Lesson code starts here ===== -->
+<a class="skip-link" href="#main-content">Skip to main content</a>
+<!-- ===== Lesson code ends here ===== -->
+
+<header class="site-header">
+    <div class="logo">
+       <a href="index.html">Teyvat Adventurer's Journal</a>
+    </div>
+<!-- ===== Lesson code starts here ===== -->
+<nav class="main-nav" aria-label="Main Navigation">
+    <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="domains.html" class="active" aria-current="page">Domains</a></li>
+        <li><a href="reflections.html">Reflections</a></li>
+        <li><a href="contact.html">Contact</a></li>
+    </ul>
+</nav>
+<!-- ===== Lesson code ends here ===== -->
+</header>
+
+<!-- ===== Lesson code starts here ===== -->
+
+<main id="main-content">
+
+    <!-- PROFILE HERO -->
+    <section class="hero-section">
+
+        <p class="subtitle">✦ ADVENTURER PROFILE ✦</p>
+
+        <h1>Meet the Traveler</h1>
+
+        <h2>Caithlene Rheign M. Tanay</h2>
+
+        <p>
+            A Computer Science student on a journey
+            of learning, discovery, and creativity.
+        </p>
+
+    </section>
+
+
+    <!-- ABOUT ME -->
+    <section class="container">
+
+        <h2 class="section-title">✦ About Me ✦</h2>
+
+        
+<section class="container">
+
+    <h2 class="section-title">✦ About Me ✦</h2>
+
+    <div class="card">
+
+        <!-- MY PROFILE PICTURE -->
+        <img
+            src="assets/images/traveler-avatar.jpg"
+            alt="My profile picture"
+            class="profile-image"
+        >
+
+        <h3>My Story</h3>
+
+        <p>
+            Hello! I am Caithlene Rheign M. Tanay,
+            a Computer Science student passionate
+            about technology, creativity, and
+            continuous learning.
+        </p>
+
+    </div>
+
+</section>
+
+
+
+    <!-- PERSONAL INFORMATION -->
+    <section class="container">
+
+        <h2 class="section-title">✦ Traveler Information ✦</h2>
+
+        <div class="cards-grid">
+
+            <article class="card">
+                <h3>✧ Education</h3>
+                <p>Course: BS Computer Science</p>
+                <p>School: Camarines Sur Polythecnic Colleges</p>
+                <p>Year Level: 1</p>
+            </article>
+
+            <article class="card">
+                <h3>✧ Interests</h3>
+                <p>
+                    I like to play online games, read books, and watch movies in my free time.
+                </p>
+            </article>
+
+            <article class="card">
+                <h3>✧ My Goals</h3>
+                <p>
+                    To develop my programming skills,
+                    gain knowledge in technology, and
+                    become a successful Computer
+                    Science professional.
+                </p>
+            </article>
+
+        </div>
+
+    </section>
+
+
+    <!-- SKILLS -->
+    <section class="container">
+
+        <h2 class="section-title">✦ Skills & Abilities ✦</h2>
+
+        <div class="card">
+
+            <h3>My Current Abilities</h3>
+
+            <ul>
+                <li>Basic HTML and CSS</li>
+                <li>Problem-solving</li>
+                <li>Creativity and design</li>
+                <li>Teamwork and collaboration</li>
+                <li>Willingness to learn new technologies</li>
+            </ul>
+
+        </div>
+
+    </section>
+
+
+    <!-- FAVORITE GENSHIN CHARACTER -->
+    <section class="container">
+
+        <h2 class="section-title">✦ My Favorite Character ✦</h2>
+
+        <div class="card">
+
+            <h3>My Inspiration in Teyvat</h3>
+
+            <p>
+                Kamisato Ayaka is my favorite character in Genshin Impact because of her elegance, kindness, and graceful personality. 
+                Despite her responsibilities as the daughter of the Kamisato Clan, she remains humble, caring, and thoughtful toward the people around her. 
+                I admire her dedication, discipline, and determination to fulfill her duties while staying true to herself. Her beauty, strength, and gentle heart make her an inspiring character to me. 
+                Just like Ayaka, I hope to face life's challenges with grace, patience, and perseverance.
+            </p>
+
+        </div>
+
+    </section>
+
+</main>
+
+<footer class="site-footer">
+    <p>&copy; 2026 Student Name | Camarines Sur Polytechnic Colleges, Nabua, Camarines Sur.</p>
+    <p>Built with Semantic HTML5 and Vanilla CSS. Validated via W3C Standards.</p>
+</footer>
+</body>
+</html>

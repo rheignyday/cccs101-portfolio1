@@ -1,0 +1,461 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <!--
+        CCCS 101: Introduction to Computing
+        Lesson      : Web E-Portfolio Development, Quality Assurance, and Project Defense
+        Section     : 2. Information Architecture: Planning the Six-Page Site
+                      3. Curating Artifacts: Selection, Preparation, and the Artifact Card
+                      4. Writing Reflective Narratives
+                      5. Domain Exploration Pages: Applied Fields, Emerging Technology, and Local Needs
+                      7. Accessibility Audit: Testing Against WCAG 2.2
+        File        : components_demo.html
+        Description : One page that combines every HTML example from the e-portfolio
+                      lesson: skip link, six-link navigation, artifact cards with a
+                      figure and pseudocode, a reflection, a domain card, an
+                      accessible table, and a sources list.
+        Note        : Press Tab once after the page loads to see the skip link. The
+                      six navigation links point to the pages of your own
+                      e-portfolio, so they show Not Found here.
+        How to open : double-click the file, or right-click it in VS Code and
+                      choose Open with Live Server.
+    -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>E-Portfolio Components | CCCS 101 Example</title>
+   <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<!-- ===== Lesson code starts here ===== -->
+<a class="skip-link" href="#main-content">Skip to main content</a>
+<!-- ===== Lesson code ends here ===== -->
+
+<header class="site-header">
+    <div class="logo">
+        <a href="index.html">Teyvat Adventurer's Journal</a>
+    </div>
+<!-- ===== Lesson code starts here ===== -->
+<nav class="main-nav" aria-label="Main Navigation">
+    <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="domains.html"
+               class="active"
+               aria-current="page">
+                Domains
+          </a><li>
+        <li><a href="reflections.html">Reflections</a></li>
+        <li><a href="contact.html">Contact</a></li>
+    </ul>
+</nav>
+<!-- ===== Lesson code ends here ===== -->
+</header>
+
+<!-- ===== Lesson code starts here ===== -->
+
+<main id="main-content">
+
+    <!-- DOMAINS HERO -->
+    <section class="hero-section">
+        <p class="subtitle">✦ SUMERU AKADEMIYA ✦</p>
+
+        <h1>Technology Across Teyvat</h1>
+
+        <p>
+            Discover how Computer Science and emerging
+            technologies influence different fields,
+            improve education, and help communities.
+        </p>
+    </section>
+
+
+    <!-- APPLIED FIELDS -->
+    <section class="container" id="applied-fields">
+
+        <h2 class="section-title">
+            ✦ Technology Across Different Fields ✦
+        </h2>
+
+        <div class="cards-grid">
+
+            <!-- HEALTHCARE -->
+            <article class="card domain-card">
+
+                <h3>✦ Technology in Healthcare</h3>
+
+                <p>
+                    Computer technology plays an important
+                    role in improving healthcare services.
+                    Hospitals use computer systems to store
+                    patient records, organize appointments,
+                    and help medical professionals access
+                    important information.
+                </p>
+
+                <p>
+                    Telemedicine also allows patients to
+                    communicate with healthcare providers
+                    through online consultations. These
+                    technologies can make healthcare
+                    services more convenient and organized,
+                    especially for people who have difficulty
+                    traveling to medical facilities.
+                </p>
+
+                <p class="domain-connection">
+                    <strong>Connection to Computer Science:</strong>
+                    Databases, information systems, and
+                    communication technologies help
+                    healthcare professionals manage
+                    information and provide services.
+                </p>
+
+            </article>
+
+
+            <!-- EDUCATION -->
+            <article class="card domain-card">
+
+                <h3>✦ Technology in Education</h3>
+
+                <p>
+                    Technology has transformed how students
+                    learn and how teachers deliver lessons.
+                    Learning management systems, educational
+                    websites, and digital presentations allow
+                    students to access learning materials
+                    and complete academic activities.
+                </p>
+
+                <p>
+                    Online classrooms and collaborative
+                    applications also help students and
+                    teachers communicate beyond the
+                    traditional classroom. However, students
+                    need access to computers and reliable
+                    internet connections to benefit from
+                    these resources.
+                </p>
+
+                <p class="domain-connection">
+                    <strong>Connection to Computer Science:</strong>
+                    Software development, networking, and
+                    web technologies support digital
+                    classrooms and online learning.
+                </p>
+
+            </article>
+
+        </div>
+
+    </section>
+
+
+    <!-- EMERGING TECHNOLOGY -->
+    <section class="container" id="emerging-tech">
+
+        <h2 class="section-title">
+            ✦ The Future of Innovation ✦
+        </h2>
+
+        <article class="card domain-card">
+
+            <h3>Artificial Intelligence (AI)</h3>
+
+            <p>
+                Artificial Intelligence is an emerging
+                technology that allows computer systems
+                to perform tasks that normally require
+                human intelligence, such as recognizing
+                patterns, understanding language, and
+                generating information. AI is increasingly
+                used in education through tools that can
+                explain concepts, provide learning support,
+                and help students organize ideas. It can
+                make learning more accessible and
+                interactive, but its answers may sometimes
+                contain errors or biased information.
+                Students must therefore evaluate AI
+                outputs carefully and use these tools
+                responsibly instead of depending on them
+                to complete all their work.
+            </p>
+
+            <p class="domain-connection">
+                <strong>Why it matters:</strong>
+                AI can support education and productivity,
+                but human judgment, creativity, and
+                responsibility remain essential.
+            </p>
+
+        </article>
+
+    </section>
+
+
+    <!-- BENEFITS AND RISKS -->
+    <section class="container" id="ai-benefits-risks">
+
+        <h2 class="section-title">
+            ✦ Blessings and Challenges of AI ✦
+        </h2>
+
+        <p>
+            Although Artificial Intelligence offers
+            opportunities for students and educators,
+            it also presents challenges that must
+            be considered.
+        </p>
+
+        <div class="table-scroll"
+             role="region"
+             aria-labelledby="ai-table-caption"
+             tabindex="0">
+
+            <table class="domain-table">
+
+                <caption id="ai-table-caption">
+                    Benefits and Risks of Artificial
+                    Intelligence in Education
+                </caption>
+
+                <thead>
+                    <tr>
+                        <th scope="col">Aspect</th>
+                        <th scope="col">Benefits</th>
+                        <th scope="col">Risks</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+
+                    <tr>
+                        <th scope="row">Learning Support</th>
+
+                        <td>
+                            AI can explain difficult
+                            concepts and provide additional
+                            learning assistance.
+                        </td>
+
+                        <td>
+                            Students may become overly
+                            dependent on AI instead of
+                            developing independent
+                            problem-solving skills.
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <th scope="row">Information</th>
+
+                        <td>
+                            AI can help students organize
+                            ideas and find starting points
+                            for research.
+                        </td>
+
+                        <td>
+                            AI may generate inaccurate,
+                            misleading, or fabricated
+                            information.
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <th scope="row">Accessibility</th>
+
+                        <td>
+                            AI tools can provide language
+                            assistance and different ways
+                            to access learning materials.
+                        </td>
+
+                        <td>
+                            Students without suitable
+                            devices or internet access
+                            may not benefit equally.
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <th scope="row">Privacy</th>
+
+                        <td>
+                            AI can help organize information
+                            and support educational tasks.
+                        </td>
+
+                        <td>
+                            Sharing personal or confidential
+                            information with AI tools may
+                            create privacy risks.
+                        </td>
+                    </tr>
+
+                </tbody>
+
+            </table>
+
+        </div>
+
+    </section>
+
+
+    <!-- LOCAL TECHNOLOGY NEEDS -->
+    <section class="container" id="local-needs">
+
+        <h2 class="section-title">
+            ✦ Improving Our Academic Community ✦
+        </h2>
+
+        <article class="card domain-card">
+
+            <h3>
+                Limited Access to Computers in My School
+            </h3>
+
+            <!-- THE NEED -->
+            <h4>1. The Need</h4>
+
+            <p>
+                Access to computers is important for
+                students, especially those taking
+                Computer Science and other technology-
+                related courses. However, limited
+                availability of computers can make it
+                difficult for students to complete
+                programming exercises, research,
+                digital activities, and other
+                computer-based requirements.
+            </p>
+
+
+            <!-- WHO IS AFFECTED -->
+            <h4>2. Who Is Affected?</h4>
+
+            <p>
+                Students who do not own personal
+                computers may experience difficulties
+                completing assignments that require
+                programming software, document
+                editing, or specialized applications.
+                Teachers may also experience challenges
+                when conducting practical activities
+                that require students to work on
+                individual computers.
+            </p>
+
+
+            <!-- COMPUTING SOLUTION -->
+            <h4>3. A Computing Solution</h4>
+
+            <p>
+                The school could improve access to
+                computer laboratories by providing
+                additional computers, maintaining
+                existing equipment, and implementing
+                a scheduled computer-laboratory
+                reservation system. A digital
+                reservation platform could help
+                students and teachers organize
+                laboratory schedules and make better
+                use of available equipment.
+            </p>
+
+
+            <!-- RISK TO MANAGE -->
+            <h4>4. A Risk to Manage</h4>
+
+            <p>
+                Additional computers require
+                maintenance, electricity, software
+                updates, and proper security.
+                A reservation system must also
+                protect student information and
+                prevent unauthorized access.
+                The school should establish
+                responsible computer-use policies
+                and ensure that available resources
+                are distributed fairly among
+                students.
+            </p>
+
+        </article>
+
+    </section>
+
+
+    <!-- REFERENCES -->
+    <section class="container" id="references">
+
+        <h2 class="section-title">
+            ✦ Traveler's References ✦
+        </h2>
+
+        <aside class="card domain-card">
+
+            <h3>Research Sources</h3>
+
+            <p>
+                The following references provide
+                additional information about
+                Artificial Intelligence, education,
+                and responsible technology use.
+            </p>
+
+            <ol>
+
+                <li>
+                    <cite>UNESCO – AI Competency
+                    Framework for Students</cite>.
+
+                    <a
+                        href="https://www.unesco.org/en/articles/ai-competency-framework-students"
+                        target="_blank"
+                        rel="noopener noreferrer">
+                        Read the UNESCO framework →
+                    </a>
+                </li>
+
+                <li>
+                    <cite>UNESCO – Guidance for
+                    Generative AI in Education
+                    and Research</cite>.
+
+                    <a
+                        href="https://www.unesco.org/en/articles/guidance-generative-ai-education-and-research"
+                        target="_blank"
+                        rel="noopener noreferrer">
+                        Read the UNESCO guidance →
+                    </a>
+                </li>
+
+                <li>
+                    <cite>UNESCO – AI and the Right
+                    to Education</cite>.
+
+                    <a
+                        href="https://www.unesco.org/en/articles/what-you-need-know-about-ai-and-right-education"
+                        target="_blank"
+                        rel="noopener noreferrer">
+                        Read about technology access
+                        and education →
+                    </a>
+                </li>
+
+            </ol>
+
+        </aside>
+
+    </section>
+
+</main>
+
+<footer class="site-footer">
+    <p>&copy; 2026 Student Name | Camarines Sur Polytechnic Colleges, Nabua, Camarines Sur.</p>
+    <p>Built with Semantic HTML5 and Vanilla CSS. Validated via W3C Standards.</p>
+</footer>
+</body>
+</html>

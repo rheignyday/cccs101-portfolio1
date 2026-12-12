@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <!--
+        CCCS 101: Introduction to Computing
+        Lesson      : Web E-Portfolio Development, Quality Assurance, and Project Defense
+        Section     : 2. Information Architecture: Planning the Six-Page Site
+                      3. Curating Artifacts: Selection, Preparation, and the Artifact Card
+                      4. Writing Reflective Narratives
+                      5. Domain Exploration Pages: Applied Fields, Emerging Technology, and Local Needs
+                      7. Accessibility Audit: Testing Against WCAG 2.2
+        File        : components_demo.html
+        Description : One page that combines every HTML example from the e-portfolio
+                      lesson: skip link, six-link navigation, artifact cards with a
+                      figure and pseudocode, a reflection, a domain card, an
+                      accessible table, and a sources list.
+        Note        : Press Tab once after the page loads to see the skip link. The
+                      six navigation links point to the pages of your own
+                      e-portfolio, so they show Not Found here.
+        How to open : double-click the file, or right-click it in VS Code and
+                      choose Open with Live Server.
+    -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>E-Portfolio Components | CCCS 101 Example</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<!-- ===== Lesson code starts here ===== -->
+<a class="skip-link" href="#main-content">Skip to main content</a>
+<!-- ===== Lesson code ends here ===== -->
+
+<header class="site-header">
+    <div class="logo">
+        <a href="index.html">Teyvat Adventurer's Journal</a>
+    </div>
+<!-- ===== Lesson code starts here ===== -->
+<nav class="main-nav" aria-label="Main Navigation">
+    <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="domains.html" class="active" aria-current="page">Domains</a></li>
+        <li><a href="reflections.html"
+               class="active"
+               aria-current="page">
+                Reflections
+            </a></li>
+        <li><a href="contact.html">Contact</a></li>
+    </ul>
+</nav>
+<!-- ===== Lesson code ends here ===== -->
+</header>
+
+<!-- ===== Lesson code starts here ===== -->
+
+<main id="main-content">
+
+    <!-- REFLECTION HERO -->
+    <section class="hero-section">
+        <p class="subtitle">✦ THE TRAVELER'S JOURNAL ✦</p>
+
+        <h1>My Reflections</h1>
+
+        <p>
+            Every challenge is a lesson, and every
+            experience is a step toward becoming
+            a better Computer Science student.
+        </p>
+    </section>
+
+
+    <!-- DIGITAL CITIZENSHIP -->
+    <section class="container" id="digital-citizenship">
+
+        <h2 class="section-title">
+            ✦ Digital Citizenship ✦
+        </h2>
+
+        <article class="reflection card">
+
+            <h3>Using Technology with Responsibility</h3>
+
+            <h4>What?</h4>
+            <p>
+                During this course, I frequently considered how to use generative AI tools while building my web projects and writing code. 
+                At first, it was tempting to ask an AI to generate entire HTML and CSS structures whenever I got stuck. 
+                However, I realized that blindly copying generated code undermines my own learning and raises questions about academic integrity and originality. 
+                In computing, relying on tools without understanding the underlying logic can also introduce hidden bugs or security flaws. 
+                Moving forward, I will treat AI strictly as a tutor to explain concepts and help brainstorm debugging strategies, ensuring every line of code I submit is written and fully understood by me.
+            </p>
+
+            <h4>So What?</h4>
+            <p>
+                While building interactive web forms and exploring how websites handle user input during this course, I realized how easily applications can collect or expose sensitive user information without proper safeguards. 
+                 At first, my main goal as a computing student was simply making features work, without thinking about data protection. However, this experience taught me that responsible technology use means prioritizing user privacy and ethical design from the very beginning, rather than treating security as an afterthought. Every technical decision directly affects real people's digital safety. 
+                 Moving forward, I will apply data-minimization principles in my projects—collecting only essential information, validating inputs carefully, and building software that respects user trust.
+            </p>
+
+            <h4>Now What?</h4>
+            <p>
+            <aside>
+             <h3>How I Will Use Technology Differently in the Future</h3>
+             <ul>
+              <li><strong>Audit App Permissions & Privacy:</strong> Regularly review and restrict unnecessary data tracking, cookies, and third-party permissions instead of blindly clicking "Accept All."</li>
+              <li><strong>Use AI as a Learning Aid, Not a Shortcut:</strong> Ask generative AI tools to explain concepts and help me debug errors rather than letting them write my code or assignments for me.</li>
+              <li><strong>Verify Digital Information & Sources:</strong> Cross-check online claims, code snippets, and open-source packages for credibility and security before trusting or implementing them.</li>
+             <li><strong>Practice Mindful Digital Habits:</strong> Set intentional boundaries on screen time and notifications while thinking critically about how my online activity and data are stored.</li>
+             </ul>
+            </aside>
+            </p>
+
+        </article>
+
+    </section>
+
+
+    <!-- PERSONAL GROWTH -->
+    <section class="container" id="growth">
+
+        <h2 class="section-title">
+            ✦ My Journey as a Student ✦
+        </h2>
+
+        <article class="reflection card">
+
+            <h3>My Growth in Computer Science</h3>
+
+            <h4>What?</h4>
+            <p>
+                While building my e-portfolio, one of my biggest challenges was getting my main content and aside sidebar to align properly across different screen sizes. 
+                On desktop, the layout looked clean, but on smaller screens, elements overlapped and broke the page structure. 
+                At first, I felt stuck and randomly changed CSS properties hoping something would work. 
+                However, using browser developer tools to inspect the CSS box model and Flexbox alignment taught me how containers actually behave at different breakpoints. 
+                Instead of guessing, I learned to isolate layout issues step by step. 
+                Going forward, I will always design with a mobile-first mindset and test responsiveness early in the development process.
+            </p>
+
+            <h4>So What?</h4>
+            <p>
+                Solving the responsive layout issue in my e-portfolio taught me that effective debugging relies on understanding how code behaves under the hood rather than guessing at quick fixes. 
+                By inspecting elements in browser developer tools, I learned how parent containers, padding, and Flexbox properties interact across different screen sizes. 
+                More importantly, this experience changed my mindset as a computing student. 
+                Instead of feeling intimidated when my layout broke, I gained confidence in my ability to isolate problems methodically and read documentation carefully. 
+                Moving forward, I will approach every programming task with patience, test my code incrementally across devices, and treat errors as valuable feedback rather than setbacks.
+            </p>
+
+            <h4>Now What?</h4>
+            <p>
+                Reflecting on my progress in this course, I see that building static web pages with HTML and CSS is only the beginning of my journey as a computing student. 
+                Moving forward, I want to improve my JavaScript programming skills so I can create more dynamic, interactive web applications, as well as strengthen my understanding of version control with Git and GitHub. 
+                Mastering these areas is essential for collaborating on real-world software projects and writing cleaner, more maintainable code. 
+                To achieve this, I plan to build small personal coding projects every month, follow structured online documentation, and participate in peer code reviews to keep challenging myself beyond classroom assignments.
+            </p>
+
+        </article>
+
+    </section>
+
+
+    <!-- DIGITAL CITIZENSHIP COMMITMENTS -->
+    <section class="container">
+
+        <h2 class="section-title">
+            ✦ My Digital Citizenship Commitments ✦
+        </h2>
+
+        <aside class="card commitments">
+
+            <h3>My Promises as a Digital Citizen</h3>
+
+            <ul>
+                <li>
+                    I will respect other people's privacy
+                    and protect personal information.
+                </li>
+
+                <li>
+                    I will verify information before
+                    sharing it online.
+                </li>
+
+                <li>
+                    I will give proper credit to original
+                    creators and sources.
+                </li>
+
+                <li>
+                    I will use AI tools responsibly and
+                    make sure I understand the work
+                    I submit.
+                </li>
+            </ul>
+
+        </aside>
+
+    </section>
+
+</main>
+
+<footer class="site-footer">
+    <p>&copy; 2026 Student Name | Camarines Sur Polytechnic Colleges, Nabua, Camarines Sur.</p>
+    <p>Built with Semantic HTML5 and Vanilla CSS. Validated via W3C Standards.</p>
+</footer>
+</body>
+</html>
